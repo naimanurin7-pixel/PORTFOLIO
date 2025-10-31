@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: black;
+  
+}
+
+nav {
+  width: 220px;
+  background-color: rgb(40, 40, 40);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  transition: 0.3s;
+}
+
+nav img {
+  width: 100px;
+  height: 100px;
+  margin-top: 100px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+nav ul {
+  padding-top: 30px;
+  list-style: none;
+  width: 100%;
+  text-align: center;
+}
+
+nav ul li {
+  margin: 15px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  display: block;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+nav ul li a:hover {
+  background-color: rgba(59, 46, 46, 0.639);
+  border-radius: 5px;
+  color: bisque;
+}
+
+main {
+  margin-left: 221px;
+  flex: 1;
+  transition: 0.3s;
+}
+
+section {
+  min-height: 100vh;
+}
+#about {
+  font-size: 15px;
+  padding: 200px;
+  background-color: bisque;
+}
+
+#about .name1 {
+  display: flex;
+  justify-content: start;
+  font-size: 60px;
+}
+
+.my-icon {
+  margin-top: 15px;
+  display: flex;
+  justify-content: start;
+  gap: 15px;
+}
+
+.my-icon a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+
+.my-icon a:hover {
+  color: #0077b5;
+}
+
+#experience {
+  padding: 50px;
+  background-color: bisque;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+#experience .name2 {
+  font-size: 45px;
+  padding: 15px 0 15px 2px;
+  text-align: start;
+}
+
+
+#education {
+  padding: 100px;
+  background-color: bisque;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+#education .name3 {
+  font-size: 45px;
+  text-align: left;
+}
+
+#education .edu {
+  margin-top: 40px;
+  text-align: start;
+  padding: 10px;
+}
+
+#skills {
+  padding: 100px;
+  background-color: bisque;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#skills .name4 {
+  font-size: 45px;
+  text-align: left;
+}
+
+#skills .ski {
+  text-align: start;
+  padding: 10px;
+  font-style: italic;
+  color: dimgrey;
+}
+
+.ic {
+  padding: 30px 3px;
+  font-size: 40px;
+  color: dimgrey;
+}
+
+#skills .wk {
+  margin-top: 40px;
+  font-size: large;
+  text-align: start;
+  padding: 25px 0;
+  font-style: italic;
+  color: dimgrey;
+}
+
+.in li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  list-style: none;
+}
+
+#interest {
+  background-color: bisque;
+  padding: 200px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+#interest .name5 {
+  font-size: 45px;
+  text-align: left;
+}
+
+
+.site-footer {
+  background-color: #2e2d2d;
+  color: #ddd;
+  padding: 90px 250px;
+  padding-left: 100px;
+  font-family: Arial, sans-serif;
+  margin-left: 200px;
+}
+.my-iicon {
+  margin-top: 15px;
+  display: flex;
+  justify-content: start;
+  gap: 35px;
+}
+.my-iicon a {
+  padding-left: 90px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+
+.footer-links {
+  text-align: center;
+  padding: 50px 50px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;             
+  justify-content: center;   
+  gap: 60px;                 
+}
+ 
+ .footer-links a {
+  color: #fff;              
+   text-decoration: none;    
+   font-size: 16px;
+  transition: color 0.3s ease;
+} 
+
+.footer-links a:hover {
+  color:bisque;           
+} 
+html{
+  scroll-behavior: smooth;
+}
